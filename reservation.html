@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Table Reservation - MTY Restaurant</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="reservation.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h2>MTY Restaurant</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="reservation-page">
+
+    <section class="reservation-hero">
+        <h1>Reserve Your Table</h1>
+        <p>Book your table and enjoy an unforgettable dining experience.</p>
+    </section>
+
+    <section class="reservation-container">
+
+        <div class="reservation-info">
+
+            <h2>Make a Reservation</h2>
+
+            <p>
+                Plan your visit with us. Fill in the form
+                below to request your table.
+            </p>
+
+            <h3>Why Reserve With Us?</h3>
+
+            <ul>
+                <li>Comfortable dining experience</li>
+                <li>Fresh and delicious meals</li>
+                <li>Friendly customer service</li>
+                <li>Perfect place for family and friends</li>
+            </ul>
+
+        </div>
+
+        <div class="reservation-form">
+
+            <form id="reservation-form">
+
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9+ -]{9,15}"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-date">Reservation Date</label>
+                    <input
+                        type="date"
+                        id="reservation-date"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="get-in-time">Select Get-in Time</label>
+                    <select id="get-in-time" required>
+
+                        <option value="">Select Get-in Time</option>
+                        <option value="08:00 AM">08:00 AM</option>
+                        <option value="09:00 AM">09:00 AM</option>
+                        <option value="10:00 AM">10:00 AM</option>
+                        <option value="12:00 PM">12:00 PM</option>
+                        <option value="01:00 PM">01:00 PM</option>
+                        <option value="02:00 PM">02:00 PM</option>
+                        <option value="04:00 PM">04:00 PM</option>
+                        <option value="06:00 PM">06:00 PM</option>
+                        <option value="07:00 PM">07:00 PM</option>
+                        <option value="08:00 PM">08:00 PM</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="get-out-time">Select Get-out Time</label>
+                    <select id="get-out-time" required>
+
+                        <option value="">Select Get-out Time</option>
+                        <option value="08:00 AM">08:00 AM</option>
+                        <option value="09:00 AM">09:00 AM</option>
+                        <option value="10:00 AM">10:00 AM</option>
+                        <option value="12:00 PM">12:00 PM</option>
+                        <option value="01:00 PM">01:00 PM</option>
+                        <option value="02:00 PM">02:00 PM</option>
+                        <option value="04:00 PM">04:00 PM</option>
+                        <option value="06:00 PM">06:00 PM</option>
+                        <option value="07:00 PM">07:00 PM</option>
+                        <option value="08:00 PM">08:00 PM</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" required>
+
+                        <option value="">Select Guests</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5 People</option>
+                        <option value="6">6 People</option>
+                        <option value="7">7 People</option>
+                        <option value="8">8 People</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="special-request">
+                        Special Request (Optional)
+                    </label>
+
+                    <textarea
+                        id="special-request"
+                        placeholder="Any special request?"
+                        rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="reserve-btn">
+                    Book Table
+                </button>
+
+            </form>
+
+            <div id="reservation-success" hidden>
+
+                <h2>Reservation Request Received!</h2>
+
+                <p id="reservation-message"></p>
+
+                <button type="button" id="new-reservation">
+                    Make Another Reservation
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 MTY Restaurant. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

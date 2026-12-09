@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - MTY Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="payment.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h2>MTY Restaurant</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="payment-page">
+
+    <section class="payment-heading">
+        <h1>Checkout & Payment</h1>
+        <p>Complete your order with your preferred payment method.</p>
+    </section>
+
+    <section class="payment-layout">
+
+        <!-- ORDER SUMMARY -->
+        <div class="order-summary">
+            <h2>Your Order</h2>
+
+            <div id="payment-items"></div>
+
+            <div class="payment-total">
+                <span>Total Amount</span>
+                <strong id="payment-total">0 ETB</strong>
+            </div>
+
+            <a href="menu.html" class="back-menu">
+                ← Back to Menu
+            </a>
+        </div>
+
+        <!-- PAYMENT METHODS -->
+        <div class="payment-methods">
+
+            <h2>Select Payment Method</h2>
+
+            <form id="payment-form">
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="Telebirr" required>
+                    <span>
+                        <strong>Telebirr</strong>
+                        <small>Mobile payment</small>
+                    </span>
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="CBE Birr">
+                    <span>
+                        <strong>CBE Birr</strong>
+                        <small>Mobile banking</small>
+                    </span>
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="Cash on Delivery">
+                    <span>
+                        <strong>Cash on Delivery</strong>
+                        <small>Pay when your order arrives</small>
+                    </span>
+                </label>
+
+                <button type="submit" class="pay-btn">
+                    Confirm Order
+                </button>
+
+            </form>
+
+            <p class="demo-note">
+                This is a demonstration payment system.
+                No real money will be transferred.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SUCCESS MESSAGE -->
+    <section id="payment-success" hidden>
+
+        <div class="success-icon">✓</div>
+
+        <h2>Order Confirmed!</h2>
+
+        <p id="success-message"></p>
+
+        <p class="success-thanks">
+            Thank you for choosing MTY Restaurant!
+        </p>
+
+        <a href="index.html" class="home-btn">
+            Back to Home
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 MTY Restaurant. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

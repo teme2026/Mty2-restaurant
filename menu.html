@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - MTY Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2>MTY Restaurant</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="reservation.html">reservation </a>
+    </nav>
+</header>
+
+<main class="menu-page">
+    <section class="menu-hero">
+        <h1>Our Delicious Menu</h1>
+        <p>Discover delicious meals made with love.</p>
+    </section>
+
+    <!-- Search -->
+    <div class="menu-search">
+        <input type="text" id="food-search"
+        placeholder="Search for your favorite meal...">
+    </div>
+
+    <!-- Category Navigation -->
+    <div class="menu-categories">
+        <a href="#breakfast">Breakfast</a>
+        <a href="#lunch">Lunch</a>
+        <a href="#dinner">Dinner</a>
+    </div>
+
+    <!-- BREAKFAST -->
+    <section class="menu-section" id="breakfast">
+        <h2>Breakfast</h2>
+        <p>Start your day with a delicious breakfast.</p>
+
+        <div class="menu-container">
+
+            <div class="food" data-name="Special Breakfast">
+                <img src="images\special breakfast.jpg" 
+                alt="Special Breakfast">
+                <h3>Special Breakfast</h3>
+                <p>Eggs, bread, butter and tea.</p>
+                <p class="price">450 ETB</p>
+                <button class="add-cart"
+                data-name="Special Breakfast" data-price="450">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food" data-name="Cheese Sandwich">
+                <img src="images\cheese-sandwich.jpg"
+                alt="Cheese Sandwich">
+                <h3>Cheese Sandwich</h3>
+                <p>Fresh sandwich with cheese.</p>
+                <p class="price">250 ETB</p>
+                <button class="add-cart"
+                data-name="Cheese Sandwich" data-price="250">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food" data-name="Pancakes">
+                <img src="images\pancakes.jpg"
+                alt="Pancakes">
+                <h3>Pancakes</h3>
+                <p>Sweet pancakes with honey.</p>
+                <p class="price">300 ETB</p>
+                <button class="add-cart"
+                data-name="Pancakes" data-price="300">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LUNCH -->
+    <section class="menu-section" id="lunch">
+        <h2>Lunch</h2>
+        <p>Enjoy our delicious lunch meals.</p>
+
+        <div class="menu-container">
+
+            <div class="food" data-name="Special Tibs">
+                <img src="images\special tibs.jpg"
+                alt="Special Tibs">
+                <h3>Special Tibs</h3>
+                <p>Traditional Ethiopian style meat.</p>
+                <p class="price">500 ETB</p>
+                <button class="add-cart"
+                data-name="Special Tibs" data-price="500">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food" data-name="Special Pizza">
+                <img src="images\special pizza.jpg"
+                alt="Special Pizza">
+                <h3>Special Pizza</h3>
+                <p>Delicious cheese pizza.</p>
+                <p class="price">450 ETB</p>
+                <button class="add-cart"
+                data-name="Special Pizza" data-price="450">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food" data-name="Fresh Salad">
+                <img src="images\fresh-salad.jpg"
+                alt="Fresh Salad">
+                <h3>Fresh Salad</h3>
+                <p>Healthy and fresh vegetables.</p>
+                <p class="price">250 ETB</p>
+                <button class="add-cart"
+                data-name="Fresh Salad" data-price="250">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DINNER -->
+    <section class="menu-section" id="dinner">
+        <h2>Dinner</h2>
+        <p>Enjoy a perfect dinner with us.</p>
+
+        <div class="menu-container">
+
+            <div class="food" data-name="Chicken Burger">
+                <img src="images\chicken-burger.jpg"
+                alt="Chicken Burger">
+                <h3>Chicken Burger</h3>
+                <p>Fresh burger with chicken.</p>
+                <p class="price">400 ETB</p>
+                <button class="add-cart"
+                data-name="Chicken Burger" data-price="400">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food" data-name="Grilled Chicken">
+                <img src="images\grilled-chicken.jpg"
+                alt="Grilled Chicken">
+                <h3>Grilled Chicken</h3>
+                <p>Delicious grilled chicken.</p>
+                <p class="price">600 ETB</p>
+                <button class="add-cart"
+                data-name="Grilled Chicken" data-price="600">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food" data-name="Pasta">
+                <img src="images\special pasta.jpg"
+                alt="Pasta">
+                <h3>Special Pasta</h3>
+                <p>Fresh pasta with delicious sauce.</p>
+                <p class="price">350 ETB</p>
+                <button class="add-cart"
+                data-name="Special Pasta" data-price="350">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SHOPPING CART -->
+    <section class="cart-section" id="cart">
+        <h2>🛒 Your Shopping Cart</h2>
+        <p id="empty-cart">Your cart is currently empty.</p>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            <h3>Total: <span id="cart-total">0 ETB</span></h3>
+        </div>
+
+        <div class="cart-buttons">
+            <button id="clear-cart" class="clear-btn">
+                Clear Cart
+            </button>
+
+            <button id="checkout-btn" class="checkout-btn" disabled>
+                Checkout
+            </button>
+        </div>
+
+        <!-- CHECKOUT SUMMARY -->
+        <div id="checkout-summary" hidden>
+            <h2>Order Summary</h2>
+            <div id="summary-items"></div>
+            <h3>Grand Total: <span id="summary-total"></span></h3>
+            <p>Thank you for choosing MTY Restaurant!</p>
+            <button id="close-summary">Close</button>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 MTY Restaurant. All Rights Reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
